@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #1a002b 0%, #000 80%);
+}
+
+canvas {
+  display: block;
+}
+
+#ui {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: #ff66ff;
+  text-shadow: 0 0 10px #ff00cc;
+}
